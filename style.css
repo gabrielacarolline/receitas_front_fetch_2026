@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--p4); /* texto em tom neutro */
+}
+
+:root {
+    --p1: #641a2a;  /* laranja mais suave */
+  --p2: #5D4037;  /* marrom escuro (melhor pra texto) */
+  --p3: #FFF3E0;  /* fundo clarinho */
+  --p4: #585755;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--p3); /* fundo escuro */
+    color: var(--p4); /* texto claro */
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 85vh;
+    gap: 10px;
+    overflow-y: auto;
+}
+
+h1, h2 {
+    padding: 10px;
+    color: var(--p2); /* títulos em amarelo suave */
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    background-color: var(--p1); /* destaque em laranja */
+    color: var(--p4); /* texto claro dentro do card */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    & img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+    }
+    overflow-y: auto;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    padding: 20px;
+    background-color: var(--p4); /* fundo claro */
+    color: var(--p3); /* texto escuro para contraste */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid var(--p2);
+    border-radius: 5px;
+    background-color: var(--p4);
+    color: var(--p3);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--p1);
+    color: var(--p4);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: var(--p2);
+    color: var(--p3);
+}
